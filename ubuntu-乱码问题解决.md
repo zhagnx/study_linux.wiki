@@ -4,4 +4,4 @@
     <pre>export LC_CTYPE=en_US.UTF-8
     export LC_ALL=en_US.UTF-8</pre>
 
-* 之后执行 (({$source ./.bashrc})) 生效
+* 之后执行 `$source ./.bashrc` 生效
