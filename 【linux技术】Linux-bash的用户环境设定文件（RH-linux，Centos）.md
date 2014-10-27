@@ -7,7 +7,7 @@
      * 通过~/.bashrc，读取/etc/bashrc
 
      * Centos64的默认 ~/.bash_profile内容是
-  <pre>
+     ```shell
   [vagrant@localhost ~]$ cat  .bash_profile
   # .bash_profile
   # Get the aliases and functions
@@ -17,18 +17,18 @@
   # User specific environment and startup programs
   PATH=$PATH:$HOME/bin
   export PATH 
- </pre>
+    ```
  
      * Centos64的默认~/.bashrc内容是
-<pre>
-[vagrant@localhost ~]$ cat .bashrc
-# .bashrc
-# Source global definitions
-if [ -f /etc/bashrc ]; then
-   . /etc/bashrc
-fi
-# User specific aliases and functions
-</pre>
+     ```shell
+  [vagrant@localhost ~]$ cat .bashrc
+  # .bashrc
+  # Source global definitions
+  if [ -f /etc/bashrc ]; then
+     . /etc/bashrc
+  fi
+  # User specific aliases and functions
+     ```
 
 ## 其他的bash启动方式（非用户登陆方式）
  * 读取~/.bashrc
