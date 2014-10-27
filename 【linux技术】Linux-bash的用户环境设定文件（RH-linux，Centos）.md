@@ -7,7 +7,7 @@
      * 通过~/.bashrc，读取/etc/bashrc
 
      * Centos64的默认 ~/.bash_profile内容是
- <pre> 
+  <pre>
   [vagrant@localhost ~]$ cat  .bash_profile
   # .bash_profile
   # Get the aliases and functions
