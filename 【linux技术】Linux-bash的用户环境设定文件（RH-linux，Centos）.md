@@ -1,4 +1,4 @@
-#  当以bash登陆Linux环境时，
+##  当以bash登陆Linux环境时，
  * 各种用户环境设定文件的读取顺序如下
    * 读取 /etc/profile   
    * 按顺序搜索~/.bash_profile, ~/.bash_login, ~/.profile这三个文件，最先找到的文 件被读取，之后的文件忽略
@@ -30,7 +30,7 @@ fi
 # User specific aliases and functions
 </pre>
 
-# 其他的bash启动方式（非用户登陆方式）
+## 其他的bash启动方式（非用户登陆方式）
  * 读取~/.bashrc
  * 通过读取~/.bashrc,读取到~/etc/bashrc
  * 各种配置文件的一般使用方法
