@@ -5,3 +5,4 @@ Welcome to the study_linux wiki!
 * [linux bash下的一些环境配置文件](https://github.com/zhagnx/study_linux/wiki/%E3%80%90linux%E6%8A%80%E6%9C%AF%E3%80%91Linux-bash%E7%9A%84%E7%94%A8%E6%88%B7%E7%8E%AF%E5%A2%83%E8%AE%BE%E5%AE%9A%E6%96%87%E4%BB%B6%EF%BC%88RH-linux%EF%BC%8CCentos%EF%BC%89)
 
 ## 一些脚本
+* [分析系统socket使用状态的命令](https://github.com/zhagnx/study_linux/wiki/%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9Fsocket%E4%BD%BF%E7%94%A8%E7%8A%B6%E6%80%81%E7%9A%84%E5%91%BD%E4%BB%A4)
