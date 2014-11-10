@@ -1,0 +1,1 @@
+[vim vsplit的使用指南](http://d.hatena.ne.jp/mickey24/20080815/1218797020)
