@@ -1,4 +1,4 @@
-### 一个备份mysql数据库的脚本,放入crontab执行
+一个备份mysql数据库的脚本,放入crontab执行
 ```bash
 #!/bin/bash
 
@@ -14,7 +14,7 @@ done
 
 find ${BACKUP_DIR} -type f -name "*.bz2" -mtime ${BACKUP_INTERVAL} | xargs rm -Rf
 ```
-### crontab的样子
+crontab的样子
 ```bash
 0  4 * * * root sh /path/to/backup_db.sh   > /dev/null 2>&1
 ```
