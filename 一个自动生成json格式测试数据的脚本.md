@@ -20,19 +20,17 @@ unless filename && File.exist?(filename)
   puts "错误文件名。请指定文件。"
 end
 
-jsonp = "";
+jsonp = ""
 file = File.open(filename, "r")
 file.each do |line|
    jsonp = line
 end
 
 tmp = jsonp.match(%r{\{.+\}})[0]
-
 json = JSON.parse(tmp)
 
 json.each do |key, value|
  if key == "list"
-
     number.times do
       data = value[value.size - 1].dup
       code = data["code"].to_i
@@ -42,7 +40,6 @@ json.each do |key, value|
       data["gander"] = gder.sample[0]
       value.push(data)
     end
-
   end
 end
 
