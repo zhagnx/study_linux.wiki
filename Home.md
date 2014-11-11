@@ -7,3 +7,4 @@ Welcome to the study_linux wiki!
 ## 一些脚本
 * [分析系统socket使用状态的命令](https://github.com/zhagnx/study_linux/wiki/%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9Fsocket%E4%BD%BF%E7%94%A8%E7%8A%B6%E6%80%81%E7%9A%84%E5%91%BD%E4%BB%A4)
 * [一次性删除多个数据库的脚本](https://github.com/zhagnx/study_linux/wiki/%E4%B8%80%E6%AC%A1%E6%80%A7%E5%88%A0%E9%99%A4%E5%A4%9A%E4%B8%AA%E6%95%B0%E6%8D%AE%E5%BA%93%E7%9A%84%E8%84%9A%E6%9C%AC)
+* [mysql数据库备份脚本](https://github.com/zhagnx/study_linux/wiki/mysql%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%87%E4%BB%BD%E8%84%9A%E6%9C%AC)
