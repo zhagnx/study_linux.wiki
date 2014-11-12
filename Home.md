@@ -4,6 +4,7 @@ Welcome to the study_linux wiki!
 * [unbuntu乱码问题](https://github.com/zhagnx/study_linux/wiki/ubuntu-%E4%B9%B1%E7%A0%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3)
 * [linux bash下的一些环境配置文件](https://github.com/zhagnx/study_linux/wiki/%E3%80%90linux%E6%8A%80%E6%9C%AF%E3%80%91Linux-bash%E7%9A%84%E7%94%A8%E6%88%B7%E7%8E%AF%E5%A2%83%E8%AE%BE%E5%AE%9A%E6%96%87%E4%BB%B6%EF%BC%88RH-linux%EF%BC%8CCentos%EF%BC%89)
 * [一些常用git命令](https://github.com/zhagnx/study_linux/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%82%8F%E3%82%8Cgit-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
+* [wiki:linuxでファイルの複数行一行にする方法](https://github.com/zhagnx/study_linux/wiki/linux%E3%81%A7%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E8%A4%87%E6%95%B0%E8%A1%8C%E4%B8%80%E8%A1%8C%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 
 ## 一些脚本
 * [分析系统socket使用状态的命令](https://github.com/zhagnx/study_linux/wiki/%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9Fsocket%E4%BD%BF%E7%94%A8%E7%8A%B6%E6%80%81%E7%9A%84%E5%91%BD%E4%BB%A4)
