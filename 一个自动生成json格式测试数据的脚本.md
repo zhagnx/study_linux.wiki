@@ -2,7 +2,7 @@
 ```json
 callback({"staus": "0", "list":[ {"code": "0001","name": "hoge001","gander": "2"}]})
 ```
-现在需要对每个list里面生成N多个record，用于测试,比如
+现在需要对每个list里面生成N多个record，用于测试(用户名随机生成，性别水机)比如
 ```json
 callback({"staus": "0", "list":[ {"code": "0001","name": "hoge001","gander": "2"}，{"code": "0002","name": "hoge001","gander": "2"}，{"code": "0003","name": "hoge001","gander": "2"}{"code": "0004","name": "hoge001","gander": "2"}...]})
 ```
