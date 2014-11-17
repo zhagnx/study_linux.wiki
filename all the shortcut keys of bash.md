@@ -53,4 +53,4 @@
 
 * 以上介绍的大多数 Bash 快捷键仅当在 emacs 编辑模式时有效，若你将 Bash 配置为 vi 编辑模式，那将遵循 vi 的按键绑定。Bash 默认为 emacs 编辑模式。如果你的 Bash 不在 emacs 编辑模式，可通过 set -o emacs 设置。
 
-^S、^Q、^C、^Z 是由终端设备处理的，可用 stty 命令设置。
+* ^S、^Q、^C、^Z 是由终端设备处理的，可用 stty 命令设置。
