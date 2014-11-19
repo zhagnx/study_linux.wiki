@@ -50,9 +50,22 @@ pb  git://github.com/paulboone/ticgit.git
 $ git add <文件名>
 $ git commit -m "本次修改的comment消息"
 ```
-* 文件的stage和commit
+* git -p 选择行的stage
 ```bash
-$ git add <文件名>
-$ git commit -m "本次修改的comment消息"
+$ git add  -p [<文件名1> <文件名2> <文件名3>]
 ```
+* 对话模式进行git add
+```bash
+$ git add  -i [<文件名1> <文件名2> <文件名3>]
+```
+* 恢复工作区的修改
+```bash
+$ git checkout HEAD <文件名> [<文件名> <文件名>]
+```
+* 恢复stage区的内容，未commit
+```bash
+$ git reset HEAD <文件名> [<文件名> <文件名>]
+```
+关于branch的操作
+***
 
