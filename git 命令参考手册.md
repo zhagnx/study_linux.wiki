@@ -68,4 +68,7 @@ $ git reset HEAD <文件名> [<文件名> <文件名>]
 ```
 关于branch的操作
 ***
-
+* 恢复stage区的内容，未commit
+```bash
+$ git reset HEAD <文件名> [<文件名> <文件名>]
+```
