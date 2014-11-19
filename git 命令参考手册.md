@@ -43,4 +43,16 @@ $ git remote -v
 origin  git://github.com/schacon/ticgit.git
 pb  git://github.com/paulboone/ticgit.git
 ```
+日常操作
+***
+* 文件的stage和commit
+```bash
+$ git add <文件名>
+$ git commit -m "本次修改的comment消息"
+```
+* 文件的stage和commit
+```bash
+$ git add <文件名>
+$ git commit -m "本次修改的comment消息"
+```
 
