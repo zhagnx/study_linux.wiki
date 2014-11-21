@@ -66,9 +66,30 @@ $ git checkout HEAD <文件名> [<文件名> <文件名>]
 ```bash
 $ git reset HEAD <文件名> [<文件名> <文件名>]
 ```
+* 修改最近commit的内容
+```bash
+.....修改代码，然后add.....
+$ git commit -m "comment message" --amend
+```
 关于branch的操作
 ***
-* 恢复stage区的内容，未commit
+* 显示branch内容
 ```bash
-$ git reset HEAD <文件名> [<文件名> <文件名>]
+$ git branch         ##只显示本地的branch内容
+$ git branch -r      ##显示remote的branch内容
+$ git branch -a      ##包含本地和remote的branch内容
+```
+* 显示branch内容
+```bash
+$ git branch         ##只显示本地的branch内容
+$ git branch -r      ##显示remote的branch内容
+$ git branch -a      ##包含本地和remote的branch内容
+```
+* 生成或者切换branch
+```bash
+$ git branch <新branchname>     ##生成新branch    
+$ git checkout  <branchname>      ##切换至该branch
+$ git checkout  -b <新branchname>      ##生成新branch并切换至该branch
+$ git branch <新branchname> <起始点>     ## 从仓库的某个历史点开始，拉出分支，起点可以用其他分支名，也可以用 commit名，或者tag名
+$ git branch -f <已知branch> [<起始点>]  ##把已有的老分支的某个
 ```
