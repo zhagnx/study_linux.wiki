@@ -140,3 +140,5 @@ $ git log -C -C  -p -1 <起点>
 ```
 关于remote repository的操作
 ***
+* 远程仓库的clone
+
