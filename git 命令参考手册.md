@@ -141,4 +141,8 @@ $ git log -C -C  -p -1 <起点>
 关于remote repository的操作
 ***
 * 远程仓库的clone
-
+```bash
+$ git clone <repository的url> 
+$ git clone  --depth 200 <repository的url>  ##clone remote repository并且只download 过去的200个commit
+```
+* 添加新的remote repository
