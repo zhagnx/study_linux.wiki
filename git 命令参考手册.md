@@ -146,3 +146,15 @@ $ git clone <repository的url>
 $ git clone  --depth 200 <repository的url>  ##clone remote repository并且只download 过去的200个commit
 ```
 * 添加新的remote repository
+```bash
+$ git remote add <新 remote repository名> <repository的url> 
+```
+* 显示remote branch 
+```bash
+$ git branch -r
+```
+
+* 从remote branch
+```bash
+$ 
+```
